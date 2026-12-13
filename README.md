@@ -8,7 +8,7 @@ Convenient in that it had some relation with the target resolution of the pictur
 And also convenient to detect the  300Hz and 450Hz pilot tones. 
 
 Nevertheless the code was largely unfinished; 
-It took only one github-copilot promt to produce a working prototype application. Here's that prompt: 
+It took only one github-copilot prompt to produce a working prototype application. Here's that prompt: 
 
 
 Hello this directory contains a set of files with some unfinished code for weather fax reception. I'd like to see it finished. The code was initially meant to capture radio reception in a file to then decode this file later. I would however prefer code that does continuous capture. So it should listen for a start sequence 300Hz black white for 5 seconds, then sync on the phasing signal, to then capture the image until a stop signal is detected.
