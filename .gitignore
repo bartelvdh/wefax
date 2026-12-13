@@ -1,0 +1,13 @@
+# Object files
+*.o
+*.a
+
+# Executables
+*.out
+
+# Build directories
+build/
+bin/
+
+# IDE
+.vscode/
