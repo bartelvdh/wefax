@@ -10,8 +10,8 @@
 #include "iq_to_symb.h"
 #include "symb_to_png.h"
 
-#define D_SAMPLE_RATE 4608000.0
-#define D_DECIMATION_FACTOR 16
+#define D_SAMPLE_RATE 2304000.0
+#define D_DECIMATION_FACTOR 8 
 #define TEMP_BUFFER_SIZE 1024
 
 int wav_sample_rate = (int)(D_SAMPLE_RATE / D_DECIMATION_FACTOR);
